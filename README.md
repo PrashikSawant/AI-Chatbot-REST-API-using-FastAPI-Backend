@@ -112,7 +112,7 @@ day17-fastapi-backend/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/PrashikSawant/day17-fastapi-backend.git
+https://github.com/PrashikSawant/AI-Chatbot-REST-API-using-FastAPI-Backend
 
 cd day17-fastapi-backend
 ```
@@ -335,8 +335,7 @@ I build projects daily and document the learning journey publicly.
 If you found this project useful, consider giving it a ⭐ on GitHub.
 
 Repository:
-https://github.com/PrashikSawant/day17-fastapi-backend
-
+https://github.com/PrashikSawant/AI-Chatbot-REST-API-using-FastAPI-Backend
 ---
 
 # 📅 Project Status
